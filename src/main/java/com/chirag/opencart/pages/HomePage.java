@@ -26,6 +26,8 @@ public class HomePage {
     public String doSearch(String productName){
         page.fill(search, productName);
         page.click(searchIcon);
-        return page.textContent(searchPageHeader);
+        String header = page.textContent(searchPageHeader);
+        System.out.println("search header: " + header);
+        return header;
     }
 }
